@@ -1,0 +1,16 @@
+name = "mcc-h1"
+
+[toolchain]
+tool_exe = "C:/Program Files (x86)/Steam/steamapps/common/Halo The Master Chief Collection/Halo Custom Edition/tool.exe"
+tags_dir = "C:/Program Files (x86)/Steam/steamapps/common/Halo The Master Chief Collection/halo1/tags"
+data_dir = "C:/Program Files (x86)/Steam/steamapps/common/Halo The Master Chief Collection/halo1/data"
+maps_dir = "C:/Program Files (x86)/Steam/steamapps/common/Halo The Master Chief Collection/halo1/maps"
+launch_command = ""
+
+[bsp]
+format = "quake2"
+executable = "tools/qbsp.exe"
+
+[materials]
+example = "levels/trenchbridge/example/example"
+metal = "levels/trenchbridge/example/metal"

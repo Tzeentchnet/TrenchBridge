@@ -1,0 +1,23 @@
+// Minimal TrenchBridge fixture map using Valve 220 texture axes.
+{
+"classname" "worldspawn"
+"message" "TrenchBridge Box"
+{
+( -64 -64 -64 ) ( -64 64 -64 ) ( 64 64 -64 ) example [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -64 -64 64 ) ( 64 -64 64 ) ( 64 64 64 ) example [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -64 -64 -64 ) ( 64 -64 -64 ) ( 64 -64 64 ) metal [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 -64 -64 ) ( 64 64 -64 ) ( 64 64 64 ) metal [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 64 -64 ) ( -64 64 -64 ) ( -64 64 64 ) metal [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 64 -64 ) ( -64 -64 -64 ) ( -64 -64 64 ) metal [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+{
+"classname" "info_player_start"
+"origin" "0 0 0"
+"angle" "90"
+}
+{
+"classname" "light"
+"origin" "0 0 48"
+"light" "300"
+}

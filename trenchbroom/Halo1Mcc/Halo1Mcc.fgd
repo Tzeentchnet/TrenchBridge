@@ -1,0 +1,14 @@
+@SolidClass = worldspawn : "Worldspawn"
+[
+  message(string) : "Map title"
+]
+
+@PointClass color(0 255 0) size(-16 -16 -16, 16 16 16) = info_player_start : "Player start"
+[
+  angle(integer) : "Facing angle" : 0
+]
+
+@PointClass color(255 240 180) size(-8 -8 -8, 8 8 8) = light : "Light"
+[
+  light(integer) : "Intensity" : 300
+]

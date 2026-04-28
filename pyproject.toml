@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trenchbridge"
+version = "0.1.0"
+description = "A TrenchBroom to Halo 1 MCC bridge prototype."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+]
+
+[project.scripts]
+trenchbridge = "trenchbridge.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/trenchbridge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
